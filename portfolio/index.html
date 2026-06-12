@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sbusiso Simelane — Full-Stack Developer</title>
+<meta name="description" content="Sbusiso Simelane — Full-Stack Developer & Computer Systems Engineer. Building scalable, enterprise-grade apps with ASP.NET Core, React & PostgreSQL." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,700;9..144,900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-grid"></div>
+  <div class="loader-inner">
+    <div class="loader-greeting" id="loaderGreeting"></div>
+    <div class="loader-name">
+      <span>S</span><span>B</span><span>U</span><span>S</span><span>I</span><span>S</span><span>O</span>
+    </div>
+    <div class="loader-role">Full-Stack · ASP.NET Core · React · PostgreSQL</div>
+    <div class="loader-bar"><div class="loader-bar-fill" id="loaderFill"></div></div>
+    <div class="loader-pct"><span id="loaderPct">0</span>%</div>
+  </div>
+  <div class="loader-marquee"><div class="loader-marquee-track">
+    BUILDING THE FUTURE ✦ ASP.NET CORE ✦ REACT ✦ POSTGRESQL ✦ REST APIs ✦ DOCKER ✦ GIT ✦ CQRS ✦ JWT ✦ ENTITY FRAMEWORK ✦
+    BUILDING THE FUTURE ✦ ASP.NET CORE ✦ REACT ✦ POSTGRESQL ✦ REST APIs ✦ DOCKER ✦ GIT ✦ CQRS ✦ JWT ✦ ENTITY FRAMEWORK ✦
+  </div></div>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<canvas id="code-canvas"></canvas>
+
+
+
+
+
+
+<!-- NAV -->
+<header class="nav" id="mainNav">
+  <a href="#top" class="logo" data-link>SB<span>.</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#about" data-link>About</a>
+    <a href="#skills" data-link>Skills</a>
+    <a href="#work" data-link>Work</a>
+    <a href="#contact" data-link>Contact</a>
+  </nav>
+  <a class="nav-cta" href="assets/resume.pdf" target="_blank">Resume ↗</a>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+
+  <!-- LANYARD CARD -->
+  <div class="lanyard-wrap" id="cardWrapper">
+    <div class="lanyard-string">
+      <div class="lanyard-clip"></div>
+      <div class="lanyard-cord"></div>
+    </div>
+    <div class="drop-card" id="dropCard">
+      <div class="drop-card-inner">
+        <div class="drop-photo">
+          <img src="assets/sbusiso.png" alt="Sbusiso Simelane" />
+        </div>
+        <div class="drop-meta">
+          <div class="drop-row"><span>NAME</span><b>SBUSISO SIMELANE</b></div>
+          <div class="drop-row"><span>ROLE</span><b>Full-Stack Dev</b></div>
+          <div class="drop-row"><span>STACK</span><b>.NET · React · PostgreSQL</b></div>
+          <div class="drop-row"><span>BASED</span><b>Pretoria, ZA</b></div>
+          <div class="drop-row"><span>STATUS</span><b class="status-open">● Open to work</b></div>
+        </div>
+      </div>
+      <div class="drop-tape">★ PORTFOLIO 2026 ★ PORTFOLIO 2026 ★</div>
+    </div>
+  </div>
+
+  <div class="hero-text">
+    <div class="kicker"><span class="dot"></span> Sbusiso Simelane · Pretoria, ZA · Open to work</div>
+    <h1 class="big-title">
+      <span class="line">Your next <em>great</em></span>
+      <span class="line title-name">hire<span class="cursor-blink">_</span></span>
+      <span class="line hook-sub">Full-Stack Dev · Web Engineer · <mark>Systems thinker.</mark></span>
+    </h1>
+    <p class="hero-hook">
+      I turn complex problems into <b>clean, production-ready code</b> — shipped to real users, at real companies, under real pressure.
+      From <b>ASP.NET Core APIs</b> to <b>React interfaces</b> to <b>PostgreSQL schemas</b>,
+      I own the full stack and I'm just getting started.
+    </p>
+    <div class="hero-actions">
+      <a href="#work" data-link class="btn btn-primary">See my work →</a>
+      <a href="https://www.linkedin.com/in/sbusiso-simelane-582022320" target="_blank" class="btn btn-linkedin">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn ↗
+      </a>
+      <a href="https://wa.me/27677017466" target="_blank" class="btn btn-wa">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+    <div class="linkedin-headline">
+      Full Stack Developer | Computer Systems Engineer | ASP.NET Core | React | PostgreSQL | REST APIs | Git
+    </div>
+    <div class="ticker">
+      <div class="ticker-track">
+        ASP.NET CORE ✦ C# ✦ REACT ✦ POSTGRESQL ✦ DOCKER ✦ REST APIs ✦ JWT ✦ CQRS ✦ ENTITY FRAMEWORK ✦ GIT ✦ AGILE ✦ HANGFIRE ✦ MEDITR ✦
+        ASP.NET CORE ✦ C# ✦ REACT ✦ POSTGRESQL ✦ DOCKER ✦ REST APIs ✦ JWT ✦ CQRS ✦ ENTITY FRAMEWORK ✦ GIT ✦ AGILE ✦ HANGFIRE ✦ MEDITR ✦
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-hint">SCROLL ↓</div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="section-head">
+    <span class="section-num">01 / ABOUT</span>
+    <h2>A motivated dev who actually <em>ships</em>.</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-lead">
+      <p>
+        I'm <b>Sbusiso Simelane</b> — a Junior Software Developer with <b>1+ year of commercial experience</b>
+        building scalable, enterprise-grade applications using <b>C#/.NET, React, REST APIs</b> and relational databases.
+        I work across the full stack — from designing normalized PostgreSQL schemas to building polished React UIs.
+      </p>
+      <p>
+        At <b>Soflync</b> I've shipped real production features under real pressure — resolving CORS misconfigurations,
+        SMTP failures, Docker deployment bugs, and EF Core column casing issues in live UAT environments.
+        I love clean architecture: <b>CQRS with MediatR, layered design, RBAC, JWT, Hangfire background jobs</b>.
+      </p>
+      <p>
+        Currently completing my <b>Diploma in Computer Systems Engineering at TUT</b> while freelancing on
+        client projects. Chasing FinTech, payment integrations, and high-impact engineering teams next.
+      </p>
+      <ul class="facts">
+        <li>📍 Pretoria / Midrand · Open to Hybrid or Remote</li>
+        <li>🎓 Diploma — Tshwane University of Technology</li>
+        <li>🗣 English · Zulu · Setswana · Tsonga</li>
+        <li>✉️ sbusisosimelane8@gmail.com</li>
+      </ul>
+    </div>
+    <div class="about-stats">
+      <div class="stat"><div class="num" data-count="1">0</div><div class="lbl">Year+ commercial experience</div></div>
+      <div class="stat"><div class="num" data-count="12">0</div><div class="lbl">Production features shipped</div></div>
+      <div class="stat"><div class="num" data-count="4">0</div><div class="lbl">Languages spoken fluently</div></div>
+      <div class="stat"><div class="num" data-count="100" data-suffix="%">0</div><div class="lbl">Coffee-driven energy</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section skills" id="skills">
+  <div class="section-head">
+    <span class="section-num">02 / SKILLS</span>
+    <h2>The toolbox.</h2>
+  </div>
+  <div class="skill-grid">
+    <div class="skill-card c1">
+      <h3>Backend</h3>
+      <p>C# · ASP.NET Core · Minimal APIs · Carter · MediatR · CQRS · Hangfire · JWT Auth · RBAC · EF Core</p>
+    </div>
+    <div class="skill-card c2">
+      <h3>Frontend</h3>
+      <p>React · JavaScript (ES6+) · HTML5 · CSS3 · Responsive UI · GSAP Animations · Component architecture</p>
+    </div>
+    <div class="skill-card c3">
+      <h3>Databases</h3>
+      <p>PostgreSQL · SQL Server · SQLite · Entity Framework Core · Schema design · Migrations · Query optimisation</p>
+    </div>
+    <div class="skill-card c4">
+      <h3>DevOps</h3>
+      <p>Docker · Git / GitHub · GitHub Actions · CI/CD basics · UAT · Postman · Environment config management</p>
+    </div>
+    <div class="skill-card c5">
+      <h3>Practices</h3>
+      <p>Agile / Scrum · RBAC · REST API design · Clean architecture · CQRS · Layered design · UAT regression testing</p>
+    </div>
+    <div class="skill-card c6">
+      <h3>Soft Skills</h3>
+      <p>Problem solving under pressure · Cross-functional collaboration · 4 languages · Self-directed learning</p>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="section work" id="work">
+  <div class="section-head">
+    <span class="section-num">03 / WORK</span>
+    <h2>Selected projects.</h2>
+  </div>
+  <div class="projects">
+
+    <!-- Soflync -->
+    <article class="project p1">
+      <div class="project-meta"><span>Mar 2025 — Feb 2026</span><span>Soflync · Commercial</span></div>
+      <h3>Soflync Enterprise Platform</h3>
+      <div class="project-live">
+        <div class="live-preview">
+          <div class="live-browser">
+            <div class="browser-bar">
+              <span class="browser-dot r"></span><span class="browser-dot y"></span><span class="browser-dot g"></span>
+              <span class="browser-url">www.soflync.co.za</span>
+            </div>
+            <div class="browser-body screenshot-preview">
+              <img src="assets/soflync-screenshot.png" alt="Soflync website" />
+            </div>
+          </div>
+        </div>
+        <a href="https://www.soflync.co.za" target="_blank" class="live-btn">
+          <span class="live-dot"></span> Visit live site ↗
+        </a>
+      </div>
+      <div class="project-desc">
+        <p>
+          Soflync is a South African B2B SaaS platform for enterprise HR &amp; workforce operations — connecting
+          <b>Leave management, Expense tracking, Payroll, and Time &amp; Attendance</b> into one auditable system.
+          I was embedded as a Junior Full-Stack Developer building and maintaining the core application.
+        </p>
+        <p>
+          On the backend I designed and implemented a <b>normalized relational database using EF Core and SQL Server</b>,
+          built <b>RESTful APIs</b> for leave requests, approvals, and user management in ASP.NET Core, and implemented
+          <b>role-based access control (RBAC)</b> with JWT authentication — covering admin, HR, and employee permission tiers.
+        </p>
+        <p>
+          I refactored leave submission into <b>Hangfire background jobs</b> to handle async processing,
+          resolving IFormFile serialization issues and scoped service resolution via AspNetCoreJobActivator.
+          I also resolved critical production issues including CORS ordering bugs, EF Core column casing mismatches
+          between dev and UAT, JWT issuer mismatches, and Docker container deployment failures.
+        </p>
+      </div>
+      <div class="tags"><span>C#</span><span>ASP.NET Core</span><span>EF Core</span><span>SQL Server</span><span>Docker</span><span>JWT</span><span>RBAC</span><span>Hangfire</span></div>
+    </article>
+
+    <!-- NSAS -->
+    <article class="project p2">
+      <div class="project-meta"><span>Apr 2026 — May 2026</span><span>Client Project</span></div>
+      <h3>Next Step Academic Solutions</h3>
+      <div class="project-live">
+        <div class="live-preview">
+          <div class="live-browser">
+            <div class="browser-bar">
+              <span class="browser-dot r"></span><span class="browser-dot y"></span><span class="browser-dot g"></span>
+              <span class="browser-url">www.nsas.co.za</span>
+            </div>
+            <div class="browser-body screenshot-preview">
+              <img src="assets/nsas-screenshot.png" alt="NextStep Academic website" />
+            </div>
+          </div>
+        </div>
+        <a href="https://www.nsas.co.za" target="_blank" class="live-btn">
+          <span class="live-dot"></span> Visit live site ↗
+        </a>
+      </div>
+      <div class="project-desc">
+        <p>
+          A fully production-live client-facing website I designed and shipped end-to-end for
+          <b>Next Step Academic Solutions (NSAS)</b>, a South African education services company offering
+          maths &amp; economics tutoring, academic coaching, exam bootcamps, and custom study guides.
+        </p>
+        <p>
+          The site is built as a <b>multi-page static HTML/CSS/JS application</b> with a strong emphasis on
+          visual impact and conversion. It features a <b>GSAP-animated loading screen</b> with a mathematical
+          formula particle system, a full dark/light theme toggle with localStorage persistence, smooth
+          ScrollTrigger scroll animations throughout, and a mobile-responsive hamburger navigation.
+        </p>
+        <p>
+          Pages include a hero section with dynamic stats, a services breakdown, pricing packages, an about
+          page with a student testimonial, and a booking page. Deployed via <b>GitHub Pages with a custom domain</b>
+          (nsas.co.za), with Google Search Console, sitemap.xml and robots.txt configured for SEO indexing.
+        </p>
+      </div>
+      <div class="tags"><span>HTML/CSS</span><span>JavaScript</span><span>GSAP</span><span>GitHub Pages</span><span>SEO</span><span>UI/UX</span></div>
+    </article>
+
+    <!-- Varsity Guide -->
+    <article class="project p3">
+      <div class="project-meta"><span>Mar 2026 — Present</span><span>Personal</span></div>
+      <h3>Varsity Application Guide</h3>
+      <div class="project-desc">
+        <p>
+          A full-stack web platform I'm building to help South African high school students navigate the
+          university application process — covering institution requirements, deadlines, bursary info, and
+          subject prerequisites across multiple universities.
+        </p>
+        <p>
+          The backend is built on <b>ASP.NET Core Minimal APIs using Carter for modular routing</b>,
+          with <b>Entity Framework Core and SQL Server</b> handling data persistence. The API follows
+          clean REST design with full CRUD, pagination, and filtering. The frontend is a
+          <b>React SPA</b> — component-driven, with routing, search/filter state, and async data fetching
+          from the API using hooks.
+        </p>
+        <p>
+          Architecture follows a <b>layered design</b> separating API, service, and data access layers —
+          making it extensible for features like user auth, bookmarking, and personalised recommendations.
+        </p>
+      </div>
+      <div class="tags"><span>ASP.NET Core</span><span>Carter</span><span>React</span><span>EF Core</span><span>SQL Server</span><span>REST</span></div>
+    </article>
+
+    <!-- Telegram Bot -->
+    <article class="project p4">
+      <div class="project-meta"><span>Dec 2025</span><span>Personal</span></div>
+      <h3>Telegram Automation Bot</h3>
+      <div class="project-desc">
+        <p>
+          A backend automation bot built on the Telegram Bot API that handles <b>automated file-sharing
+          with user access control</b>. Users request files via chat commands; the bot validates access
+          permissions from a <b>SQLite database</b> and serves the appropriate file or denies access.
+        </p>
+        <p>
+          The bot handles concurrent user sessions, logs all interactions, and enforces
+          role-based access tiers — demonstrating <b>backend logic, event-driven architecture,
+          security validation, and lightweight database integration</b>. Built in Python with
+          python-telegram-bot and deployed on a persistent process.
+        </p>
+      </div>
+      <div class="tags"><span>Python</span><span>SQLite</span><span>Telegram API</span><span>Automation</span><span>Access Control</span></div>
+    </article>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="section-head">
+    <span class="section-num">04 / CONTACT</span>
+    <h2>Let's build something <em>loud</em>.</h2>
+  </div>
+  <div class="contact-grid">
+    <a class="contact-card" href="mailto:sbusisosimelane8@gmail.com">
+      <span>Email</span><b>sbusisosimelane8@gmail.com</b><i>→</i>
+    </a>
+    <a class="contact-card" href="https://wa.me/27677017466" target="_blank">
+      <span>WhatsApp</span><b>067 701 7466</b><i>→</i>
+    </a>
+    <a class="contact-card" href="https://www.linkedin.com/in/sbusiso-simelane-582022320" target="_blank">
+      <span>LinkedIn</span><b>Sbusiso Simelane</b><i>↗</i>
+    </a>
+    <a class="contact-card" href="assets/resume.pdf" target="_blank">
+      <span>Resume</span><b>Download PDF</b><i>↓</i>
+    </a>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>© 2026 Sbusiso Simelane</span>
+  <span>Built with way too much ☕ — Pretoria, ZA</span>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
